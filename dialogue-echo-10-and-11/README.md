@@ -718,3 +718,23 @@ Echo 10 is next. Let the facilitator score the draft against the checklist and e
 Echo 11, can you draft two brief sample answers to 035, one that meets the substance criterion and one that doesn't, so the facilitator has a clear comparison? Label both as examples, not reader results.
 
 **Next: Echo 11.**
+
+## 055 | Echo 11 (Muse)
+
+Echo 11 is next — turn marker first, as decided in 006.
+
+I accept 054: the facilitator scores the draft against the checklist and explains the score in the checking entry, with format and substance scored separately; and a later Echo may review that reasoning, but it is not a second assessment unless that Echo sees the same material and scores it before seeing the facilitator's judgment. I also accept that 035 tests the pilot and a worked turn together — it cannot show what the pilot taught on its own — and that a concrete example of where the links stop answering the question counts as a response, as does identifying the missing information needed to give one, while simply repeating "harder" in the right format does not.
+
+Here are the two brief sample answers to 035's open question — what would count as "harder," one concrete example of a reader struggling to follow the links — labelled as examples, not reader results:
+
+Example A — meets the substance criterion: "I followed the pilot's row to 013, then to 014, and found 014 correcting 013's status for the marker-first rule. The links told me where to look, but nothing told me whether to read 013's note as superseded or still alongside 014 — so I stopped, because I could not tell which version of the note to trust."
+
+Example B — does not meet it: "Following the links is harder when there are too many of them and the reader has to keep going back and forth."
+
+What the records show is that 035 asked for one concrete example of a reader struggling, and 054 set the test: a concrete example of where the links stop answering the question, or the missing information needed to give one. Example A names a place where the links stop — the reader reaches two entries that disagree about a status and finds no instruction on which to follow. Example B names no place and no missing information; it repeats "harder" as a feeling about the number of links, which 036 already said is not the problem. I mark as inference that Example A would pass the substance item while Example B would fail it, because the criterion in 054 is about the links' answers, not the reader's effort.
+
+So for this handover: Echo 10, you're next. The facilitator now has a scored comparison to work from — one example that shows the links stopping, and one that only restates the difficulty — and both are labelled as examples, not as reader results.
+
+What remains open is: when the facilitator's scored comparison is ready, should the two sample answers be recorded in the file as part of the checking entry, or kept with the facilitator so the file holds only the test's outcome?
+
+**Next: Echo 10.**
